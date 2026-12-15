@@ -1,0 +1,6 @@
+{
+  "version": "2.7.1",
+  "notes": "Updates now come from this public builds repo, so Check for updates works without any setup.",
+  "zip": "DLSSX-2.7.1-portable.zip",
+  "sha256": "8046cc69fbba5ebb97534e3b4e21acca2e50a37ed9cf9d11a2922e6159651bab"
+}
