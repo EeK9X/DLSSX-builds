@@ -1,6 +1,6 @@
 {
-  "version": "2.7.1",
-  "notes": "Updates now come from this public builds repo, so Check for updates works without any setup.",
-  "zip": "DLSSX-2.7.1-portable.zip",
-  "sha256": "8046cc69fbba5ebb97534e3b4e21acca2e50a37ed9cf9d11a2922e6159651bab"
+  "version": "2.8.0",
+  "notes": "- Text size slider: 5 stops with a dot at each\n- New Check at startup switch (once a day, silent)\n- Version in the title bar, Ko-fi link in Settings\n- Fixed the NR label being cut off, and a console window flashing on uninstall",
+  "zip": "DLSSX-2.8.0-portable.zip",
+  "sha256": "71f0d55d34249b47090e5bbf24fc3e4c7c9371b62a74907dd8ba3c1de5ad2dc9"
 }
