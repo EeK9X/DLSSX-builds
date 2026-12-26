@@ -1,6 +1,6 @@
 {
-  "version": "2.8.1",
-  "notes": "- Your games' original DLSS files are better protected: a full disk or a running game no longer gets in the way of restoring them\n- Uninstall puts NVIDIA driver settings back as they were, and asks first if a game is still open\n- Settings are saved safely, and an older settings copy is kept\n- Fixed the game list staying empty after a download during the first scan\n- More anti-cheat systems are recognized\n- Opens much faster once your DLSS files are there",
-  "zip": "DLSSX-2.8.1-portable.zip",
-  "sha256": "85df94111a5468a98d37cc3d12bc4868f683cb617a4c845faf5763bfb9b0a1e5"
+  "version": "2.8.2",
+  "notes": "- DLSSX no longer deletes or replaces another program's files when both share a folder\n- Update game checks the game first, so it never puts an older DLSS over one Steam just installed\n- The window keeps responding while a download is being saved\n- The text size slider is a plain line",
+  "zip": "DLSSX-2.8.2-portable.zip",
+  "sha256": "fe1fa5b16c40e562508063e4052edf6c7452666aefe3a94d2290d854fe93f023"
 }
