@@ -1,6 +1,6 @@
 {
-  "version": "2.8.2",
-  "notes": "- DLSSX no longer deletes or replaces another program's files when both share a folder\n- Update game checks the game first, so it never puts an older DLSS over one Steam just installed\n- The window keeps responding while a download is being saved\n- The text size slider is a plain line",
-  "zip": "DLSSX-2.8.2-portable.zip",
-  "sha256": "fe1fa5b16c40e562508063e4052edf6c7452666aefe3a94d2290d854fe93f023"
+  "version": "2.8.3",
+  "notes": "- DLSSX always checks a DLSS 5 patch itself. A settings file from someone else can no longer mark one as already checked\n- A game scan no longer replaces a DLSS 5 file of yours that DLSSX couldn't check",
+  "zip": "DLSSX-2.8.3-portable.zip",
+  "sha256": "28cec4c0f72606ec05da0f443fc87b56c36455e36f02f89e91ddb0312077254f"
 }
