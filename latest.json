@@ -1,0 +1,6 @@
+{
+  "version": "2.8.1-rust.1",
+  "notes": "- First preview of DLSSX written in Rust\n- Runs next to the normal DLSSX and can import its settings\n- Not tried on a real PC with an NVIDIA card yet",
+  "zip": "DLSSX-Rust-2.8.1-rust.1-portable.zip",
+  "sha256": "5dbde8fdbf9ed99b13dffd6955427a75430c236b75c76c42d23f0c0921f9c4b2"
+}
