@@ -1,6 +1,6 @@
 {
-  "version": "2.8.3",
-  "notes": "- DLSSX always checks a DLSS 5 patch itself. A settings file from someone else can no longer mark one as already checked\n- A game scan no longer replaces a DLSS 5 file of yours that DLSSX couldn't check",
-  "zip": "DLSSX-2.8.3-portable.zip",
-  "sha256": "28cec4c0f72606ec05da0f443fc87b56c36455e36f02f89e91ddb0312077254f"
+  "version": "2.8.4",
+  "notes": "License texts ship with DLSSX, texts are shorter, every tab has a Guide link",
+  "zip": "DLSSX-2.8.4-portable.zip",
+  "sha256": "0b7a78badc0fa958c23914a4c93e83cc41fe615d3342c60a9ccc6387a2deb2a2"
 }
