@@ -52,6 +52,10 @@ Games managed by Materia are left to Materia. Double-click a game to open its fo
 
 Sets the selected game's DLSS files, preset and render scale in its NVIDIA driver profile. Default hands control back to the game. Restart the game to apply.
 
+DLSSX asks the driver which profile it uses for the game's own exe, by its full path, and changes only that one. If the driver has none, DLSSX makes one for that game.
+
+**Undo settings saved to the wrong game?** Versions up to 2.8.4 could save a choice in another game's profile. Dead Island 2's went to the first Dead Island, for example. DLSSX looks for these once when it starts and lists what it found. Undo puts that profile back to what it was before DLSSX, and Keep leaves it. After an Undo, check the preset of the game you meant.
+
 **DLSS: Newest** makes the driver load its own newest DLSS (SR, RR and FG) in place of the game's files, the same setting as the NVIDIA app's DLSS Override, without the NVIDIA app. Game files stay untouched, so it's the way to update DLSS in games with anti-cheat (e.g. Easy Anti-Cheat). If DLSSX replaced that game's files earlier, it offers to put the originals back first. With no preset set, the preset becomes Latest, as the NVIDIA app does. Turn on the DLSS indicator (Settings) to see which DLSS version the game really loads.
 
 **Render scale:** DLAA 100%, Ultra Quality 77%, Quality 67%, Balanced 58%, Performance 50%, Ultra Performance 33%, or Custom (any value from 33 to 100%, by slider or typing). Works only if the game uses DLSS Super Resolution. The NVIDIA app may undo it for games it hasn't approved.
